@@ -1,0 +1,8 @@
+# Example role aliases for local review
+/app/ @frontend-owner
+/api/ @erp-domain-owner
+/api/auth.ts @security-owner
+/database/ @database-owner @finance-owner
+/finance/ @finance-owner
+/docker/ @platform-owner
+/scripts/ @platform-owner

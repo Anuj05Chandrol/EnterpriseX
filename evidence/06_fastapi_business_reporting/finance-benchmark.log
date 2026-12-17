@@ -1,0 +1,16 @@
+{
+  "tax_operations_per_run": 10000,
+  "tax_median_ms": 2.302,
+  "journal": {
+    "balanced": true,
+    "debit": 960,
+    "credit": 960,
+    "difference": 0
+  },
+  "matched_references": 500,
+  "sample_tax": {
+    "subtotal": 10000,
+    "tax": 750,
+    "total": 10750
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "provider": "local-mail",
+  "type": "order-released",
+  "kind": "purchase",
+  "order": 1
+}

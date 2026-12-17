@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-12-04T15:54:24.372Z",
+  "totals": {
+    "passed": 24,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "TypeScript",
+      "status": "passed",
+      "exitCode": 0,
+      "log": "evidence/11_local_ci_cd/typescript.log"
+    },
+    {
+      "name": "Compose configuration",
+      "status": "passed",
+      "exitCode": 0,
+      "log": "evidence/09_docker_infrastructure/compose-configuration.log"
+    },
+    {
+      "name": "Migrations",
+      "status": "passed",
+      "exitCode": 0,
+      "log": "evidence/03_database_design/migrations.log"
+    },
+    {
+      "name": "PostgreSQL workflow tests",
+      "status": "passed",
+      "exitCode": 0,
+      "tests": {
+        "passed": 11,
+        "failed": 0
+      },
+      "log": "evidence/07_cross_module_workflow/postgresql-workflow-tests.log"
+    },
+    {
+      "name": "Python finance tests",
+      "status": "passed",
+      "exitCode": 0,
+      "tests": {
+        "passed": 6,
+        "failed": 0
+      },
+      "log": "evidence/05_python_finance_processing/python-finance-tests.log"
+    },
+    {
+      "name": "Next.js build",
+      "status": "passed",
+      "exitCode": 0,
+      "log": "evidence/11_local_ci_cd/next-js-build.log"
+    },
+    {
+      "name": "Playwright browser tests",
+      "status": "passed",
+      "exitCode": 0,
+      "tests": {
+        "passed": 6,
+        "failed": 0
+      },
+      "log": "evidence/12_end_to_end_testing/playwright-browser-tests.log"
+    },
+    {
+      "name": "Finance benchmark",
+      "status": "passed",
+      "exitCode": 0,
+      "log": "evidence/06_fastapi_business_reporting/finance-benchmark.log"
+    },
+    {
+      "name": "Notification recovery tests",
+      "status": "passed",
+      "exitCode": 0,
+      "tests": {
+        "passed": 1,
+        "failed": 0
+      },
+      "log": "evidence/08_integrations/notification-recovery-tests.log"
+    },
+    {
+      "name": "Live service verification",
+      "status": "passed",
+      "exitCode": 0,
+      "log": "evidence/14_local_deployment/live-service-verification.log"
+    }
+  ]
+}

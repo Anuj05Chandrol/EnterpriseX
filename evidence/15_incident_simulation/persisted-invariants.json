@@ -1,0 +1,7 @@
+{
+  "ledger_imbalance": "0",
+  "duplicate_invoices": "0",
+  "stock_valuation_mismatch": "0",
+  "incomplete_workflows": "0",
+  "unposted_movements": "0"
+}

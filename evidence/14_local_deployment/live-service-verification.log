@@ -1,0 +1,7 @@
+200 http://127.0.0.1:3000
+200 http://127.0.0.1:4000/ready
+200 http://127.0.0.1:4000/api/docs/
+200 http://127.0.0.1:8000/health
+200 http://127.0.0.1:8000/docs
+Reporting returned persisted data and its database role rejects user reads and order writes
+PostgreSQL analytics returned observed rows. Persisted reconciliation was clean. Local mail output exists.

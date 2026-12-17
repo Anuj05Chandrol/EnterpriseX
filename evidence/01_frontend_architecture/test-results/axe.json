@@ -1,0 +1,14 @@
+[
+  {
+    "url": "http://127.0.0.1:3000/",
+    "timestamp": "2026-12-04T15:54:13.682Z",
+    "passedRules": 21,
+    "violations": []
+  },
+  {
+    "url": "http://127.0.0.1:3000/",
+    "timestamp": "2026-12-04T15:54:14.315Z",
+    "passedRules": 20,
+    "violations": []
+  }
+]

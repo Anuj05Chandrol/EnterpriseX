@@ -1,0 +1,124 @@
+{"requestId":"66c93cb2-8145-4a92-9410-6baeeeaa24bb","method":"POST","path":"/auth/login","status":200,"ms":152}
+{"requestId":"8471c551-80f3-4676-8ce9-7a9a96a4b912","method":"POST","path":"/auth/login","status":200,"ms":40}
+{"requestId":"e9b59c68-02ab-40b7-bc85-338a3e61926c","method":"POST","path":"/auth/login","status":200,"ms":43}
+{"requestId":"337e474c-1411-4cd6-8405-fe55b8aab203","method":"POST","path":"/auth/login","status":200,"ms":36}
+{"requestId":"c5aaecb9-454e-41f2-985e-2eb3058acb78","method":"POST","path":"/auth/login","status":200,"ms":38}
+{"requestId":"0b818ca3-13fa-43e8-a246-7fb98ab1566a","method":"POST","path":"/auth/login","status":200,"ms":41}
+{"requestId":"b10342c4-f775-4829-aeb2-618002fa9817","method":"POST","path":"/auth/login","status":200,"ms":37}
+{"requestId":"ba0613f5-6a43-412c-a63c-d3521e41386b","method":"POST","path":"/auth/login","status":200,"ms":47}
+{"requestId":"b86e71ad-adf7-4f2b-8785-c806d4fd1bc9","method":"POST","path":"/commands/partner","status":200,"ms":34}
+{"requestId":"e9e17a74-6d2c-4ed3-b8e9-9f438199675d","method":"POST","path":"/commands/partner","status":200,"ms":11}
+{"requestId":"e4397e47-5fd5-480d-87c0-d4e2e94a8502","method":"POST","path":"/commands/product","status":200,"ms":15}
+{"requestId":"abeb3990-9f9a-4118-8390-a197a4b57ef7","method":"GET","path":"/health","status":200,"ms":0}
+{"requestId":"ef2bd20e-f485-44b3-b0cc-af39ed3473bf","method":"GET","path":"/ready","status":200,"ms":3}
+{"requestId":"2c277667-73c1-4abe-aff6-353bb40207c2","method":"GET","path":"/api/openapi.json","status":200,"ms":0}
+{"requestId":"5669a9a1-d4f6-4307-bdb3-4731da7d4f01","method":"GET","path":"/dashboard","status":401,"ms":0}
+{"requestId":"7b34deb1-2182-4926-b673-c183fb2758a4","method":"POST","path":"/api/v1/commands/pay","status":400,"ms":3}
+✔ OpenAPI contract, health, and invalid or unauthenticated traffic (567.3193ms)
+{"requestId":"9350a400-dc61-4649-a6d1-2444f771de04","method":"POST","path":"/commands/order","status":200,"ms":18}
+{"requestId":"7b884961-4689-40a4-8419-8ff1f0922035","method":"POST","path":"/commands/submit","status":200,"ms":15}
+{"requestId":"2798a969-8da4-421b-8f3e-204cdc686515","method":"POST","path":"/commands/approve","status":200,"ms":21}
+{"requestId":"677eb957-58a3-4057-a3fb-de44ee1c55f6","method":"POST","path":"/commands/release","status":200,"ms":16}
+{"requestId":"8e59fc85-69fa-4ee5-bb43-6ef10c27f6ee","method":"POST","path":"/commands/fulfill","status":200,"ms":38}
+{"requestId":"5ff3e780-c504-4c9c-a60b-cb36e7da2ac3","method":"POST","path":"/api/v1/commands/fulfill","status":409,"ms":12}
+{"requestId":"b766192e-d06e-469b-9628-c2b74595f29d","method":"POST","path":"/api/v1/commands/fulfill","status":409,"ms":7}
+{"requestId":"43f11c5e-5679-4251-a4e6-e4cf7e56064a","method":"POST","path":"/api/v1/commands/invoice","status":409,"ms":9}
+{"requestId":"aefb0f15-cc8e-4538-b4cd-9d0dae7f9794","method":"POST","path":"/commands/invoice","status":200,"ms":31}
+{"requestId":"f29c0fb1-f104-4617-abc7-54e4b2c15fae","method":"POST","path":"/commands/invoice","status":200,"ms":6}
+{"requestId":"0eae6e69-44aa-4c98-9df9-c17b42269ae1","method":"POST","path":"/api/v1/commands/invoice","status":409,"ms":9}
+{"requestId":"c2817efc-c014-4e60-b64c-16aa1d8b1629","method":"POST","path":"/commands/fulfill","status":200,"ms":30}
+{"requestId":"b2cc09da-1852-4f46-8f91-61cabbe7cdd0","method":"POST","path":"/api/v1/commands/invoice","status":409,"ms":13}
+{"requestId":"7a7d6fb2-3269-44bf-a53b-a10360df454c","method":"POST","path":"/commands/pay","status":200,"ms":25}
+{"requestId":"f1c7bf9d-086c-43dc-a61b-2716985310ab","method":"POST","path":"/api/v1/commands/pay","status":409,"ms":11}
+{"requestId":"edf109d3-076f-4390-abc2-ce384e742844","method":"POST","path":"/commands/pay","status":200,"ms":24}
+✔ Purchase-to-pay, partial receipt, rollback, duplicate invoice and payment allocation (340.5516ms)
+{"requestId":"d0b9dd92-7895-429e-b757-8ca4a44ebce0","method":"POST","path":"/commands/order","status":200,"ms":17}
+{"requestId":"6fbd21cc-88ae-469e-819b-00a63ef6e2a3","method":"POST","path":"/commands/submit","status":200,"ms":13}
+{"requestId":"25f49b92-4d05-4d8a-b342-759f160267a0","method":"POST","path":"/commands/approve","status":200,"ms":14}
+{"requestId":"637d341f-ba01-47cf-a501-acb779bd0977","method":"POST","path":"/commands/release","status":200,"ms":15}
+{"requestId":"821f87ed-25f4-45fd-95fd-590ce808da5c","method":"POST","path":"/commands/fulfill","status":200,"ms":24}
+{"requestId":"d0da3f11-bacd-4a3c-a3cb-821986ff6e29","method":"POST","path":"/commands/order","status":200,"ms":12}
+{"requestId":"49ec69ca-1bce-4fdc-a610-5051bb5dfbcc","method":"POST","path":"/commands/submit","status":200,"ms":13}
+{"requestId":"f686c425-0c6a-4f61-b4d4-42690717b946","method":"POST","path":"/commands/approve","status":200,"ms":16}
+{"requestId":"ba6dbe18-4177-4dff-a364-db40e26b3eba","method":"POST","path":"/commands/release","status":200,"ms":17}
+{"requestId":"9a712e1e-c895-4555-b2cc-421dc1288c8a","method":"POST","path":"/commands/fulfill","status":200,"ms":19}
+{"requestId":"88826858-b907-47f1-b8a3-11948364af1e","method":"POST","path":"/commands/invoice","status":200,"ms":18}
+{"requestId":"dbabccd6-cc92-40c8-a221-c1995aa30dbb","method":"POST","path":"/commands/pay","status":200,"ms":14}
+{"requestId":"b5c7de52-e4f4-4279-ada6-8ce0106663ba","method":"GET","path":"/records/audit","status":200,"ms":8}
+✔ Order-to-cash and weighted average stock cost (229.7657ms)
+{"requestId":"197f7ad5-857e-4541-acb5-8ba78b2c32dd","method":"POST","path":"/commands/order","status":200,"ms":11}
+{"requestId":"e91aed0b-a79a-46a5-8ba5-5c6716a9d0dc","method":"POST","path":"/commands/submit","status":200,"ms":11}
+{"requestId":"736d6d24-1291-4c81-80cf-abdca35cde5e","method":"POST","path":"/commands/approve","status":200,"ms":12}
+{"requestId":"dfca0dd0-f293-4bfb-82c3-3c95e2aafad0","method":"POST","path":"/commands/release","status":200,"ms":10}
+{"requestId":"58847719-f9cc-48a3-82b3-04bc9ef173ba","method":"POST","path":"/commands/fulfill","status":200,"ms":13}
+{"requestId":"0e6bd700-8172-441d-a528-d7435987301d","method":"POST","path":"/api/v1/commands/fulfill","status":409,"ms":52}
+{"requestId":"4c26e61b-2164-4966-b6f8-1290f5d916e8","method":"POST","path":"/commands/fulfill","status":200,"ms":14}
+{"requestId":"32797dca-966b-4cbe-99fd-829c36dc7429","method":"POST","path":"/commands/fulfill","status":200,"ms":22}
+✔ Concurrent receipts cannot overfill, and concurrent retries share one result (132.7871ms)
+{"requestId":"ed864b62-1be1-4150-b99d-0ff3c4841b58","method":"POST","path":"/commands/order","status":200,"ms":20}
+{"requestId":"a058ae80-a7dc-4fd2-9333-f84ddd3a34f0","method":"POST","path":"/commands/submit","status":200,"ms":10}
+{"requestId":"b3631e02-3153-42f5-a38f-a11db0b7a3fc","method":"POST","path":"/api/v1/commands/submit","status":404,"ms":4}
+{"requestId":"d417158d-80fc-42da-b6bc-59efdf9dcc9d","method":"POST","path":"/api/v1/commands/submit","status":404,"ms":5}
+{"requestId":"649218cb-3354-43ab-8b0c-f635b70f0d31","method":"POST","path":"/api/v1/commands/approve","status":403,"ms":5}
+{"requestId":"f1270814-671e-4430-b0f3-067239e721e5","method":"POST","path":"/api/v1/commands/approve","status":409,"ms":9}
+{"requestId":"b25124ce-4dad-4b74-b075-dbbec594be9c","method":"POST","path":"/commands/approve","status":200,"ms":12}
+{"requestId":"79b8735d-93f6-4153-84c8-5f5ea778710f","method":"POST","path":"/commands/approve","status":200,"ms":12}
+{"requestId":"6594f51f-dea1-436d-adc4-3eba9c30728c","method":"POST","path":"/commands/order","status":200,"ms":10}
+{"requestId":"2dd4f2b2-b71d-4c38-aada-b3b7c549931a","method":"POST","path":"/commands/submit","status":200,"ms":13}
+{"requestId":"06f4ad0f-8672-4dcf-9695-212da222c5c7","method":"POST","path":"/api/v1/commands/approve","status":403,"ms":7}
+{"requestId":"1c95fb2b-5432-4c76-b5a0-16b46249fa49","method":"GET","path":"/api/v1/records/ledger","status":403,"ms":2}
+{"requestId":"cce91cb1-2751-4204-aa53-7f6d695b37af","method":"GET","path":"/records/access","status":200,"ms":3}
+{"requestId":"2d1b5ef5-d858-4e7c-878b-db37b67773aa","method":"POST","path":"/auth/refresh","status":200,"ms":7}
+{"requestId":"eb4fb1de-8e60-42c5-9efd-7aa733defdba","method":"POST","path":"/api/v1/auth/refresh","status":401,"ms":6}
+{"requestId":"f6a2571d-940e-43ae-92ca-529e52e6dd3f","method":"GET","path":"/api/v1/dashboard","status":401,"ms":2}
+{"requestId":"7b0a2973-25f4-4168-ad2f-42b6a62de776","method":"POST","path":"/auth/logout","status":204,"ms":4}
+{"requestId":"cef8221d-7bf6-406d-b8fa-47ed87f71e31","method":"GET","path":"/api/v1/dashboard","status":401,"ms":2}
+✔ Role, organization, branch, department, warehouse, approval level and revocation (168.9218ms)
+✔ Database rejects unbalanced journals at commit and appended posted lines (20.2191ms)
+{"requestId":"4c154813-b8d3-4475-8434-1fc775c7e689","method":"GET","path":"/vendor/37","status":200,"ms":3}
+{"requestId":"3e19fcc7-1999-4a78-b4e2-1dc79be1d251","method":"POST","path":"/api/v1/integrations/documents","status":422,"ms":3}
+{"requestId":"60b59764-b552-43eb-98eb-8e71f4473dba","method":"POST","path":"/documents","status":200,"ms":15}
+{"requestId":"ba480e74-33f0-4a6c-9853-68347c31ffec","method":"POST","path":"/documents","status":200,"ms":7}
+{"requestId":"c1eba77d-9a03-4847-915b-4e5504c0a813","method":"GET","path":"/documents/4","status":200,"ms":4}
+✔ Vendor integration, file validation, deterministic duplicate upload and download (44.5169ms)
+{"requestId":"22913808-ed8b-4ed3-aca3-9b761e951495","method":"POST","path":"/commands/order","status":200,"ms":12}
+{"requestId":"c92781e3-c428-4ab2-a212-bc94af156228","method":"POST","path":"/commands/submit","status":200,"ms":10}
+{"requestId":"0d7cc64c-9665-497a-88cc-908b14857a8e","method":"POST","path":"/commands/approve","status":200,"ms":15}
+{"requestId":"249d2553-78d8-449c-b2fe-562b8b1ffe2c","method":"POST","path":"/commands/release","status":200,"ms":18}
+{"requestId":"10cc4dbd-5f2f-4576-ac8d-a422d4773f63","method":"POST","path":"/commands/diagnose","status":200,"ms":15}
+✔ Detect and roll back synthetic stock, incomplete fulfillment, and missing-journal incidents (124.5832ms)
+{"requestId":"ce903f32-3f91-481a-abfa-4907abeda54c","method":"POST","path":"/api/v1/integrations/accounting","status":422,"ms":3}
+{"requestId":"bc415e8e-dd23-445c-b54b-9c936cc55300","method":"POST","path":"/accounting","status":200,"ms":13}
+{"requestId":"ae398fe7-2f8d-47b4-ae7e-0b01339ec701","method":"POST","path":"/accounting","status":200,"ms":5}
+{"requestId":"b6d6f722-58b3-4aeb-8d37-59d21e585288","method":"POST","path":"/api/v1/integrations/accounting","status":409,"ms":5}
+{"requestId":"a1db7f5f-0b71-48eb-8d33-6502cc6efd25","method":"POST","path":"/commands/reverse","status":200,"ms":11}
+{"requestId":"41de139e-2fc0-4976-9c00-23b10b0e6208","method":"POST","path":"/api/v1/commands/reverse","status":409,"ms":7}
+{"requestId":"03c1499d-01ec-434a-a54e-6989584c5803","method":"GET","path":"/records/profitLoss","status":200,"ms":3}
+{"requestId":"e51ce877-f61e-427d-a82f-0ce1be97f147","method":"GET","path":"/records/balanceSheet","status":200,"ms":4}
+{"requestId":"cfd9ea65-f5f3-4833-a29a-ae950a907d93","method":"GET","path":"/records/cashFlow","status":200,"ms":3}
+✔ Accounting import validates, deduplicates and reverses balanced CSV (73.7669ms)
+{"requestId":"c7ce6365-f5c7-4e76-a7dc-1812e59e3dbd","method":"POST","path":"/commands/adjust","status":200,"ms":15}
+{"requestId":"725ee9de-45d8-4c0e-a40d-e6849ff66013","method":"POST","path":"/api/v1/commands/transfer","status":403,"ms":5}
+{"requestId":"aef56751-0eb5-4429-8ae0-9fa345c9c3e1","method":"POST","path":"/api/v1/commands/transfer","status":404,"ms":6}
+{"requestId":"dd5da6df-07c6-42dd-81c5-6f6339ddbc2a","method":"POST","path":"/commands/transfer","status":200,"ms":19}
+✔ Valued adjustments and scoped transfers preserve inventory and accounting (78.0598ms)
+{"requestId":"2ae9c01c-9386-45f3-aad6-5a251069e1af","method":"POST","path":"/commands/order","status":200,"ms":11}
+{"requestId":"143d561a-a2a2-4040-8bdc-bbe1fecbdfeb","method":"POST","path":"/commands/submit","status":200,"ms":10}
+{"requestId":"d78f0919-cfbd-4b0a-b9b9-26e98ffda91b","method":"POST","path":"/commands/approve","status":200,"ms":12}
+{"requestId":"c7492447-ba7e-4997-a6c9-3fcf8a62b729","method":"POST","path":"/commands/release","status":200,"ms":15}
+{"requestId":"e700e34a-f9ff-4910-af88-601d9d3faa88","method":"POST","path":"/commands/fulfill","status":200,"ms":21}
+{"requestId":"659f0034-daea-42ce-b49d-07635ad05ade","method":"POST","path":"/commands/invoice","status":200,"ms":20}
+{"requestId":"7c97dd1d-537e-4231-b178-c4d83014ca86","method":"POST","path":"/commands/credit","status":200,"ms":30}
+{"requestId":"43e5614c-9b41-46ca-8a77-b80dc5a247cf","method":"POST","path":"/api/v1/commands/credit","status":409,"ms":14}
+{"requestId":"41dfe736-3d14-453f-be49-88e93d6dabc5","method":"POST","path":"/api/v1/commands/pay","status":409,"ms":12}
+{"requestId":"3f21a5e1-2985-4afc-8a18-34b03e94d98b","method":"POST","path":"/commands/pay","status":200,"ms":22}
+{"requestId":"d8f2aa7c-6b19-4cf6-b77c-d9e0335aed41","method":"POST","path":"/api/v1/commands/credit","status":409,"ms":15}
+✔ Credit notes reduce the unpaid balance with proportional tax and a balanced journal (212.9262ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3134.3602

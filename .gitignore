@@ -1,0 +1,11 @@
+.env.local
+node_modules
+.next
+.venv
+.tools
+.data
+.npm-cache
+.pip-cache
+__pycache__
+.pytest_cache
+*.tsbuildinfo

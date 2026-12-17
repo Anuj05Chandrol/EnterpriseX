@@ -1,0 +1,36 @@
+{"requestId":"d021fda4-6eb7-481a-8fee-d222f3c9987f","method":"POST","path":"/auth/login","status":200,"ms":158}
+{"requestId":"7e2a2342-e251-4021-b7a0-4423b734d309","method":"POST","path":"/auth/login","status":200,"ms":35}
+{"requestId":"546fc04c-cb15-4f32-8ce2-1d181fcf142f","method":"POST","path":"/auth/login","status":200,"ms":34}
+{"requestId":"b0e9be48-210a-4cd7-b852-33d9b3085dd9","method":"POST","path":"/auth/login","status":200,"ms":36}
+{"requestId":"cd31a714-4de7-49e5-aa0c-4ee2a127de64","method":"POST","path":"/auth/login","status":200,"ms":34}
+{"requestId":"47cffc6f-b50a-47d8-963d-8a56e1ab1517","method":"POST","path":"/auth/login","status":200,"ms":34}
+{"requestId":"2f7bd2c9-ddf9-4bb9-b773-31b69a49d476","method":"POST","path":"/auth/login","status":200,"ms":33}
+{"requestId":"fdbbb59f-4f62-4e8f-afb4-a77005a378dd","method":"POST","path":"/auth/login","status":200,"ms":34}
+{"requestId":"ea51ec13-b591-4060-abf6-f62c05522745","method":"POST","path":"/commands/partner","status":200,"ms":21}
+{"requestId":"36bc235f-fefa-463b-9c83-330ae17dffda","method":"POST","path":"/commands/partner","status":200,"ms":9}
+{"requestId":"22c3d3a3-368d-4a47-ba7c-1c9b2206c2b5","method":"POST","path":"/commands/product","status":200,"ms":13}
+{"requestId":"67964033-4e19-48a1-ac7a-4ccf18fecd10","method":"POST","path":"/commands/order","status":200,"ms":27}
+{"requestId":"5885508f-a0b1-4059-adb6-4b2a132b5309","method":"POST","path":"/commands/submit","status":200,"ms":17}
+{"requestId":"36b6af3e-d933-4ef3-9647-13e4f69d9c0a","method":"POST","path":"/commands/approve","status":200,"ms":17}
+{"requestId":"89115869-dc32-4ae0-87a0-0347b88a51be","method":"POST","path":"/commands/release","status":200,"ms":11}
+{"requestId":"83437488-4de3-4786-abbb-2f899d741e89","method":"POST","path":"/commands/fulfill","status":200,"ms":60}
+{"requestId":"bdce5523-7242-4ca7-a1c1-db462165c09f","method":"POST","path":"/api/v1/commands/fulfill","status":409,"ms":14}
+{"requestId":"9a74431c-29b0-4078-aba9-110f8e9f2a1a","method":"POST","path":"/api/v1/commands/fulfill","status":409,"ms":7}
+{"requestId":"166bead2-4590-45ae-943b-a12a1ad55d10","method":"POST","path":"/api/v1/commands/invoice","status":409,"ms":9}
+{"requestId":"aacc6556-d949-48cf-ac67-461103df110e","method":"POST","path":"/commands/invoice","status":200,"ms":28}
+{"requestId":"be2c6d6b-2db3-4f75-b0b5-ca475f9e1e8d","method":"POST","path":"/commands/invoice","status":200,"ms":5}
+{"requestId":"792cd653-256e-435f-bebf-f1b32dbfffad","method":"POST","path":"/api/v1/commands/invoice","status":409,"ms":6}
+{"requestId":"a8922ce4-bffd-441d-9903-94b0f0c89a08","method":"POST","path":"/commands/fulfill","status":200,"ms":19}
+{"requestId":"7616e62e-9c71-4e3c-9bc5-28d8d1b3c4b6","method":"POST","path":"/api/v1/commands/invoice","status":409,"ms":11}
+{"requestId":"96773156-d01f-4804-9ec4-9eb9c4e7de26","method":"POST","path":"/commands/pay","status":200,"ms":21}
+{"requestId":"71aab1a6-4a66-4311-814a-26019d078580","method":"POST","path":"/api/v1/commands/pay","status":409,"ms":8}
+{"requestId":"7dd1cbc3-7434-49d8-b818-4cd22c33c311","method":"POST","path":"/commands/pay","status":200,"ms":16}
+✔ Purchase-to-pay, partial receipt, rollback, duplicate invoice and payment allocation (802.7393ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1609.3995

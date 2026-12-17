@@ -1,0 +1,6 @@
+001_core.sql verified
+002_journal_append.sql verified
+003_controls.sql verified
+004_inventory_operations.sql verified
+005_credit_notes.sql verified
+Synthetic seed verified

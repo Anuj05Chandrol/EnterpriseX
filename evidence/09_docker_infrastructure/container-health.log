@@ -1,0 +1,4 @@
+NAME                              IMAGE                COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+enterprisex-assessment8-db-1      postgres:17-alpine   "docker-entrypoint.s…"   db        34 minutes ago   Up 34 minutes (healthy)   127.0.0.1:45432->5432/tcp
+enterprisex-assessment8-redis-1   redis:7-alpine       "docker-entrypoint.s…"   redis     34 minutes ago   Up 34 minutes (healthy)   127.0.0.1:46379->6379/tcp
+PONG

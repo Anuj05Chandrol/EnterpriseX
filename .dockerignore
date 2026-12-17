@@ -1,0 +1,9 @@
+.env.local
+.venv
+.data
+.next
+node_modules
+.npm-cache
+.pip-cache
+evidence
+.tools

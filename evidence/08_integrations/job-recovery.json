@@ -1,0 +1,6 @@
+{
+  "jobId": "event-32",
+  "attempts": 2,
+  "previousState": "failed",
+  "verifiedState": "completed"
+}

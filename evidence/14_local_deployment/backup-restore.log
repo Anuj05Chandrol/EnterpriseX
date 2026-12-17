@@ -1,0 +1,96 @@
+Created workspace-local PostgreSQL backup at .data/backups/enterprisex-20261204-211923.sql
+ set_config 
+------------
+ 
+(1 row)
+
+ setval 
+--------
+     15
+(1 row)
+
+ setval 
+--------
+    106
+(1 row)
+
+ setval 
+--------
+      1
+(1 row)
+
+ setval 
+--------
+      2
+(1 row)
+
+ setval 
+--------
+      1
+(1 row)
+
+ setval 
+--------
+      9
+(1 row)
+
+ setval 
+--------
+     79
+(1 row)
+
+ setval 
+--------
+     39
+(1 row)
+
+ setval 
+--------
+     20
+(1 row)
+
+ setval 
+--------
+     15
+(1 row)
+
+ setval 
+--------
+     11
+(1 row)
+
+ setval 
+--------
+     25
+(1 row)
+
+ setval 
+--------
+      9
+(1 row)
+
+ setval 
+--------
+     14
+(1 row)
+
+ setval 
+--------
+     22
+(1 row)
+
+ setval 
+--------
+      1
+(1 row)
+
+ setval 
+--------
+     56
+(1 row)
+
+ restored_journals 
+-------------------
+                33
+(1 row)
+

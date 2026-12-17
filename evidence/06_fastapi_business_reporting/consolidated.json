@@ -1,0 +1,149 @@
+{
+  "data": {
+    "finance": [
+      {
+        "dimension": "1000",
+        "debit": 43500,
+        "credit": 44760
+      },
+      {
+        "dimension": "1100",
+        "debit": 44300,
+        "credit": 44300
+      },
+      {
+        "dimension": "1200",
+        "debit": 218000,
+        "credit": 36200
+      },
+      {
+        "dimension": "1300",
+        "debit": 1260,
+        "credit": 0
+      },
+      {
+        "dimension": "2000",
+        "debit": 44760,
+        "credit": 44760
+      },
+      {
+        "dimension": "2100",
+        "debit": 43200,
+        "credit": 202000
+      },
+      {
+        "dimension": "2200",
+        "debit": 100,
+        "credit": 500
+      },
+      {
+        "dimension": "2300",
+        "debit": 8520,
+        "credit": 0
+      },
+      {
+        "dimension": "4000",
+        "debit": 1000,
+        "credit": 43800
+      },
+      {
+        "dimension": "4100",
+        "debit": 0,
+        "credit": 16000
+      },
+      {
+        "dimension": "5000",
+        "debit": 27680,
+        "credit": 0
+      }
+    ],
+    "inventory": [
+      {
+        "dimension": "00432475-0bb3-4295-81dc-cd1866ee8001",
+        "units": 10,
+        "cents": 12000
+      },
+      {
+        "dimension": "34363f03-c394-45b6-a1de-5a5a313b6241",
+        "units": 20,
+        "cents": 28400
+      },
+      {
+        "dimension": "5b3747e7-f104-472b-8087-4aa4cc11c19f",
+        "units": 22,
+        "cents": 32500
+      },
+      {
+        "dimension": "BROWSER-a562f1b9",
+        "units": 4,
+        "cents": 6000
+      },
+      {
+        "dimension": "BROWSER-db61d121",
+        "units": 4,
+        "cents": 6000
+      },
+      {
+        "dimension": "BROWSER-f43ac8fe",
+        "units": 4,
+        "cents": 6000
+      },
+      {
+        "dimension": "SALE-3c0db294",
+        "units": 3,
+        "cents": 3000
+      },
+      {
+        "dimension": "SALE-cde1d23d",
+        "units": 3,
+        "cents": 3000
+      },
+      {
+        "dimension": "a0f611f9-1c1f-4521-b0c3-77827f08356e",
+        "units": 10,
+        "cents": 12000
+      },
+      {
+        "dimension": "a458a785-c0c2-435c-ab83-1b6a21650f30",
+        "units": 10,
+        "cents": 12000
+      },
+      {
+        "dimension": "b1f28b58-7641-4cc2-8634-d8a1573a9adf",
+        "units": 20,
+        "cents": 28400
+      },
+      {
+        "dimension": "e3671407-43b9-4c00-86d9-ef37f9133165",
+        "units": 22,
+        "cents": 32500
+      }
+    ],
+    "procurement": [
+      {
+        "dimension": "approved",
+        "count": 4
+      },
+      {
+        "dimension": "fulfilled",
+        "count": 18
+      },
+      {
+        "dimension": "open",
+        "count": 3
+      },
+      {
+        "dimension": "submitted",
+        "count": 4
+      }
+    ],
+    "sales": [
+      {
+        "dimension": "fulfilled",
+        "count": 8
+      }
+    ]
+  },
+  "limit": 100,
+  "offset": 0
+}

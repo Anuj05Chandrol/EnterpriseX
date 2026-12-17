@@ -1,0 +1,46 @@
+services:
+  api:
+    image: enterprisex-assessment8-node:local
+    build: {context: ., dockerfile: docker/Node.Dockerfile}
+    command: ["node","--import","tsx","api/index.ts"]
+    environment:
+      BIND_HOST: 0.0.0.0
+      DATABASE_URL: postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      JWT_SECRET: ${JWT_SECRET}
+      REPORTING_KEY: ${REPORTING_KEY:-${JWT_SECRET}}
+      FINANCE_URL: http://finance:8000
+      REDIS_URL: redis://redis:6379
+    depends_on:
+      db: {condition: service_healthy}
+    ports: ["127.0.0.1:4000:4000"]
+    volumes: ["./.data/documents:/workspace/.data/documents"]
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://localhost:4000/ready').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+  finance:
+    build: {context: ., dockerfile: docker/Finance.Dockerfile}
+    environment:
+      REPORTING_DATABASE_URL: postgres://enterprise_report:${REPORTING_DB_PASSWORD:-unconfigured}@db:5432/${POSTGRES_DB}
+      REPORTING_KEY: ${REPORTING_KEY:-${JWT_SECRET}}
+    depends_on:
+      db: {condition: service_healthy}
+    ports: ["127.0.0.1:8000:8000"]
+  web:
+    image: enterprisex-assessment8-node:local
+    command: ["node","node_modules/next/dist/bin/next","start","--hostname","0.0.0.0"]
+    environment: {ERP_API_URL: "http://api:4000"}
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on:
+      api: {condition: service_healthy}
+  worker:
+    image: enterprisex-assessment8-node:local
+    command: ["node","--import","tsx","api/worker.ts"]
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      REDIS_URL: redis://redis:6379
+    volumes: ["./.data/mail:/workspace/.data/mail"]
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}

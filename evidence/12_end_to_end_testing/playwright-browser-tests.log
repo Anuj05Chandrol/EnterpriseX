@@ -1,0 +1,13 @@
+
+Running 6 tests using 1 worker
+
+
+[1/6] tests\e2e\accessibility.spec.ts:5:1 › login and ERP overview pass automated WCAG A and AA checks
+[2/6] tests\e2e\docs.spec.ts:3:1 › Express and FastAPI Swagger pages render the live contracts
+[3/6] tests\e2e\purchase.spec.ts:4:1 › purchase-to-pay browser workflow persists stock, invoice and payment
+[4/6] tests\e2e\sales.spec.ts:4:1 › order-to-cash browser workflow dispatches reserved units and collects payment
+[5/6] tests\e2e\workspace.spec.ts:4:1 › sign in, browse connected ERP modules, create and find a vendor
+[6/6] tests\e2e\workspace.spec.ts:32:1 › mobile sales role sees scoped menu
+  6 passed (10.2s)
+(node:26488) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

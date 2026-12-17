@@ -1,0 +1,23 @@
+{
+  "before": {
+    "ledger_imbalance": "0",
+    "duplicate_invoices": "0",
+    "stock_valuation_mismatch": "0",
+    "incomplete_workflows": "0",
+    "unposted_movements": "0"
+  },
+  "injected": {
+    "ledger_imbalance": "0",
+    "duplicate_invoices": "0",
+    "stock_valuation_mismatch": "1",
+    "incomplete_workflows": "1",
+    "unposted_movements": "1"
+  },
+  "after": {
+    "ledger_imbalance": "0",
+    "duplicate_invoices": "0",
+    "stock_valuation_mismatch": "0",
+    "incomplete_workflows": "0",
+    "unposted_movements": "0"
+  }
+}

@@ -1,0 +1,541 @@
+{
+  "info": {
+    "name": "EnterpriseX local API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:4000"
+    },
+    {
+      "key": "seedPassword",
+      "value": ""
+    },
+    {
+      "key": "accessToken",
+      "value": ""
+    },
+    {
+      "key": "refreshToken",
+      "value": ""
+    },
+    {
+      "key": "module",
+      "value": "procurement"
+    },
+    {
+      "key": "id",
+      "value": "1"
+    },
+    {
+      "key": "domain",
+      "value": "finance"
+    }
+  ],
+  "item": [
+    {
+      "name": "Start a local session",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/auth/login",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"admin@example.test\",\n  \"password\": \"{{seedPassword}}\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Rotate a refresh token",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/auth/refresh",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Revoke the session",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/auth/logout",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Read ERP dashboard totals",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/dashboard",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Import balanced account,debit,credit CSV",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/integrations/accounting",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Upload a vendor PDF",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/integrations/documents",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Download a vendor PDF",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/integrations/documents/{{id}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Read mock vendor details",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/integrations/vendor/{{id}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Read scoped notification job status",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/integrations/jobs/{{id}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Retry a failed notification job",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/integrations/jobs/{{id}}/retry",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Read scoped FastAPI analytics",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/reports/{{domain}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Read paginated module records",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/records/{{module}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute order",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/order",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kind\": \"purchase\",\n  \"partner\": 1,\n  \"lines\": [\n    {\n      \"product\": 1,\n      \"quantity\": 4,\n      \"unitPrice\": 1500\n    }\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "Execute submit",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/submit",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"order\": 1\n}"
+        }
+      }
+    },
+    {
+      "name": "Execute approve",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/approve",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute release",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/release",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute fulfill",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/fulfill",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute invoice",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/invoice",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute pay",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/pay",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute credit",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/credit",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute partner",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/partner",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute partnerStatus",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/partnerStatus",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute product",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/product",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute reverse",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/reverse",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute close",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/close",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute policy",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/policy",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute access",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/access",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute diagnose",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/diagnose",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute adjust",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/adjust",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute transfer",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/transfer",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Execute journal",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/commands/journal",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{$guid}}"
+          }
+        ]
+      }
+    }
+  ]
+}

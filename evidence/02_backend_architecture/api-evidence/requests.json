@@ -1,0 +1,126 @@
+[
+  {
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/dashboard",
+      "headers": {}
+    },
+    "response": {
+      "status": 401,
+      "body": {
+        "error": "Authentication required",
+        "requestId": "2e7c838e-b08a-4f9f-b5cd-1af9b9a6d31b"
+      }
+    }
+  },
+  {
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/records/ledger",
+      "headers": {
+        "authorization": "Bearer [redacted]"
+      }
+    },
+    "response": {
+      "status": 403,
+      "body": {
+        "error": "Permission denied",
+        "requestId": "24271088-25d3-45ea-b09e-6ba87d7ef7cc"
+      }
+    }
+  },
+  {
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/records/products?limit=5",
+      "headers": {
+        "authorization": "Bearer [redacted]"
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "data": [
+          {
+            "id": 28,
+            "sku": "SALE-3c0db294",
+            "name": "Sale fixture 3c0db294",
+            "category": "Synthetic",
+            "unit": "each",
+            "reorder": 1,
+            "quantity": 3,
+            "reserved": 0,
+            "available": 3,
+            "value": "3000"
+          },
+          {
+            "id": 27,
+            "sku": "BROWSER-f43ac8fe",
+            "name": "Browser fixture f43ac8fe",
+            "category": "Synthetic",
+            "unit": "each",
+            "reorder": 1,
+            "quantity": 4,
+            "reserved": 0,
+            "available": 4,
+            "value": "6000"
+          },
+          {
+            "id": 25,
+            "sku": "b1f28b58-7641-4cc2-8634-d8a1573a9adf",
+            "name": "Workflow verification item",
+            "category": "Synthetic",
+            "unit": "each",
+            "reorder": 2,
+            "quantity": 20,
+            "reserved": 0,
+            "available": 20,
+            "value": "28400"
+          },
+          {
+            "id": 22,
+            "sku": "a458a785-c0c2-435c-ab83-1b6a21650f30",
+            "name": "Workflow verification item",
+            "category": "Synthetic",
+            "unit": "each",
+            "reorder": 2,
+            "quantity": 10,
+            "reserved": 0,
+            "available": 10,
+            "value": "12000"
+          },
+          {
+            "id": 13,
+            "sku": "00432475-0bb3-4295-81dc-cd1866ee8001",
+            "name": "Workflow verification item",
+            "category": "Synthetic",
+            "unit": "each",
+            "reorder": 2,
+            "quantity": 10,
+            "reserved": 0,
+            "available": 10,
+            "value": "12000"
+          }
+        ],
+        "limit": 5,
+        "offset": 0
+      }
+    }
+  },
+  {
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/records/products?limit=0",
+      "headers": {
+        "authorization": "Bearer [redacted]"
+      }
+    },
+    "response": {
+      "status": 400,
+      "body": {
+        "error": "limit: Too small: expected number to be >=1",
+        "requestId": "7c6d4951-70a6-40c4-99d7-f36d05f96121"
+      }
+    }
+  }
+]

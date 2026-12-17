@@ -1,0 +1,33 @@
+# Endpoint inventory
+
+- `POST /api/v1/auth/login` · Start a local session
+- `POST /api/v1/auth/refresh` · Rotate a refresh token
+- `POST /api/v1/auth/logout` · Revoke the session
+- `GET /api/v1/dashboard` · Read ERP dashboard totals
+- `POST /api/v1/integrations/accounting` · Import balanced account,debit,credit CSV
+- `POST /api/v1/integrations/documents` · Upload a vendor PDF
+- `GET /api/v1/integrations/documents/{id}` · Download a vendor PDF
+- `GET /api/v1/integrations/vendor/{id}` · Read mock vendor details
+- `GET /api/v1/integrations/jobs/{id}` · Read scoped notification job status
+- `POST /api/v1/integrations/jobs/{id}/retry` · Retry a failed notification job
+- `GET /api/v1/reports/{domain}` · Read scoped FastAPI analytics
+- `GET /api/v1/records/{module}` · Read paginated module records
+- `POST /api/v1/commands/order` · Execute order
+- `POST /api/v1/commands/submit` · Execute submit
+- `POST /api/v1/commands/approve` · Execute approve
+- `POST /api/v1/commands/release` · Execute release
+- `POST /api/v1/commands/fulfill` · Execute fulfill
+- `POST /api/v1/commands/invoice` · Execute invoice
+- `POST /api/v1/commands/pay` · Execute pay
+- `POST /api/v1/commands/credit` · Execute credit
+- `POST /api/v1/commands/partner` · Execute partner
+- `POST /api/v1/commands/partnerStatus` · Execute partnerStatus
+- `POST /api/v1/commands/product` · Execute product
+- `POST /api/v1/commands/reverse` · Execute reverse
+- `POST /api/v1/commands/close` · Execute close
+- `POST /api/v1/commands/policy` · Execute policy
+- `POST /api/v1/commands/access` · Execute access
+- `POST /api/v1/commands/diagnose` · Execute diagnose
+- `POST /api/v1/commands/adjust` · Execute adjust
+- `POST /api/v1/commands/transfer` · Execute transfer
+- `POST /api/v1/commands/journal` · Execute journal
